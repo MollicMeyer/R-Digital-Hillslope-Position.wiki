@@ -1,12 +1,10 @@
 ---
-Title: Automated Digital Hillslope Position 
-Author: Meyer Bohn
-Date: 1/6/2021
+Title: Automated Digital Hillslope Position  
+Author: Meyer Bohn  
+Date: 1/6/2021  
 ---
 ### Getting Started
 SAGA GIS (Conrad et al., 2015) is required. Please install at https://sourceforge.net/projects/saga-gis/  
-```{r setup, include=FALSE, echo=FALSE}
-```
 
 Install and load required packages  
 ```{r libraries}
