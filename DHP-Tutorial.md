@@ -1,13 +1,11 @@
 ---
-title: "Automated Digital Hillslope Position"
-author: "Meyer Bohn"
-date: "1/6/2021"
-output: html_document
+Title: Automated Digital Hillslope Position 
+Author: Meyer Bohn
+Date: 1/6/2021
 ---
-### Getting Started ###
+### Getting Started
 SAGA GIS (Conrad et al., 2015) is required. Please install at https://sourceforge.net/projects/saga-gis/  
 ```{r setup, include=FALSE, echo=FALSE}
-knitr::opts_chunk$set(include = FALSE, warning = FALSE)
 ```
 
 Install and load required packages  
@@ -48,7 +46,7 @@ rsaga.get.usage(lib = "ta_morphometry", module = "Morphometric Features", env = 
 ```
 ## Terrain Derivative Generation in SAGA
 
-SAGA requires proprietary SGRD files to operate. This code converts your input raster to a `.sgrd` file and calculates the slope and profile curvature derivatives at the specified analysis scales using `morphometric features` - a method of Multi-scale quadratic Parameterisation developed by Wood (1996).  
+SAGA requires proprietary SGRD files to operate. This code converts your input raster to a `.sgrd` file and calculates the slope and profile curvature derivatives at the specified analysis scales using `morphometric features` - a method of multi-scale quadratic parameterisation developed by Wood (1996).  
 
 ### Warning - SAGA will use 100% of CPU and significant RAM in parallel - the size of the input Raster and your computing limitations will impact speed and feasibility of this process  
 ```{r SGRD and Morphometric Features}
